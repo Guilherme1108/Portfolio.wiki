@@ -48,9 +48,15 @@ Guilherme Moreira
 
 ### Entregáveis
 * Protótipos
-*
+* Página Web
 
 ### Marcos
+|     Marcos              | Previsão     |
+| -------------           |------------- |
+| Criação da documentação | 20/10/2025   |
+| Protótipos prontos      | 22/10/2025   |
+| html finalizado         | 27/10/2025   |
+| css finalizado          | 30/10/2025   |
 
 ### Riscos
 
