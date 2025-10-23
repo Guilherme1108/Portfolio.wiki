@@ -24,7 +24,6 @@ Desenvolvimento de um portfólio pessoal para apresentação profissional, conte
 #### Estrutura do site:
 ##### Header
 * Nome completo, profissão e breve descrição.
-* Links para redes profissionais (LinkedIn e GitHub).
 
 ##### Seção 1 – Habilidades
 * Apresentar competências técnicas e interpessoais.
@@ -34,6 +33,9 @@ Desenvolvimento de um portfólio pessoal para apresentação profissional, conte
 
 ##### Seção 3 – Formação e Experiências Profissionais
 * Listar cursos, certificações e histórico profissional.
+
+##### Footer
+* Links para redes profissionais (LinkedIn e GitHub).
 
 ### Equipe do Projeto
 |     Nome            | Responsabilidade                  | Nivel de Autoridade |
