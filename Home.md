@@ -77,10 +77,10 @@ Guilherme Moreira
 ### Marcos
 |     Marcos              | Previsão     |
 | -------------           |------------- |
-| Criação da documentação | 20/10/2025   |
-| Protótipos prontos      | 22/10/2025   |
-| html finalizado         | 27/10/2025   |
-| css finalizado          | 30/10/2025   |
+| Criação da documentação | 23/10/2025   |
+| Protótipos prontos      | 24/10/2025   |
+| html finalizado         | 24/10/2025   |
+| css finalizado          | 28/10/2025   |
 
 ### Riscos
 |     Riscos                         | Solução     |
@@ -91,11 +91,11 @@ Guilherme Moreira
 
 ### Fluxo de Caixa do Projeto
 #### Entrada
-Orçamento total: 2000
+Orçamento total: R$ 1000,00
 
 #### Saída
 |     Descrição          |  Valor Unitário  | Quantidade (h / un) | Total (R$)    |
 | -------------          |   -------------  | -------------       | ------------- |
-| Designer               |   40,00          | 20/h                | R$ 800,00     |
-| Dev. Front-end JR      |   30,00          | 28h                 | R$ 840,00     |
-| Reserva de contingência|                  |                     | R$ 200,00     |
+| Designer               |   40,00          | 2/h                 | R$ 80,00      |
+| Dev. Front-end Jr      |   18,75          | 8/h                 | R$ 150,00     |
+| Reserva de contingência|                  |                     | R$ 100,00     |
