@@ -12,7 +12,7 @@ Desenvolver um website com o objetivo de divulgar os projetos realizados e conhe
 Este projeto promove uma melhor experiência para quem deseja conhecer mais sobre o autor, tendo amplas informações e maneiras de contatos.
 
 ### Prazo
-2 Semanas
+4 Dias
 
 ### Descrição do Projeto e principais requisitos.
 Desenvolvimento de um portfólio pessoal para apresentação profissional, contendo informações sobre habilidades, experiências, formações e projetos desenvolvidos.
@@ -58,7 +58,7 @@ Guilherme Moreira
 * Aumento de oportunidades de emprego.
 
 #### Restrições
-* Prazo máximo 14 dias.
+* Prazo máximo 4 dias úteis.
 * Limitação de recursos externos.
 * Design Autoral.
 
