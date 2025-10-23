@@ -37,20 +37,31 @@ Guilherme Moreira
 Professora Yuri
 
 ### StakeHolders
+Professora Yuri
 Guilherme Moreira
 
 ### Premissas e Restrições
 #### Premissas
 * O Site será estático.
 * Utilizará apenas linguagem de marcação
+* Entrega dentro do prazo estipulado.
+* Aumento de oportunidades de emprego.
 
 #### Restrições
 * Prazo máximo 14 dias.
 * Não utilizar frameworks.
 
 ### Entregáveis
-* Protótipos
-* Página Web
+#### Protótipos
+* Protótipo de baixa fidelidade.
+* Protótipo de alta fidelidade.
+
+#### Página Web
+* Estrutura HTML.
+* Uso semântico das tags.
+* Estilização com CSS.
+* Versão hospedada.
+* README.
 
 ### Marcos
 |     Marcos              | Previsão     |
@@ -61,5 +72,18 @@ Guilherme Moreira
 | css finalizado          | 30/10/2025   |
 
 ### Riscos
+|     Riscos                         | Solução     |
+| -------------                      |------------- |
+| Atrasos na criação de protótipos.  | Desenvolver um cronograma detalhado com prazos realistas.  |
+| HTML mal organizado.               |  Adotar boas práticas de estruturação do código, como indentação correta, e semântico das tags.   |
+| Responsividade.                    |Desenvolver o layout com abordagem mobile first e realizar testes em diferentes tamanhos de tela e dispositivos.|
 
 ### Fluxo de Caixa do Projeto
+#### Entrada
+Orçamento total: 2000
+
+####Saída
+|     Descrição      |  Valor Unitário  | Quantidade (h / un) | Total (R$)    |
+| -------------      |   -------------  | -------------       | ------------- |
+| Designer           |   40,00          | 20/h                | R$ 800,00     |
+| Dev. Front-end JR  |   30,00          | 28h                 | R$ 840,00     |
