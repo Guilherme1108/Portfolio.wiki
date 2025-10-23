@@ -1,29 +1,39 @@
 # TAP (Termo de Abertura de Projeto)
 
-A equipe deve se reunir e realizar a criação da TAP.
-
 ### Controle de Versões
 |     Versão    |     Data      |     Autor    |
 | ------------- | ------------- | -------------     |
 | 0.1           | 16/10/2025    | Guilherme Moreira |
 
 ### Objetivos deste Projeto
-Desenvolver uma aplicação web com o objetivo de divulgar os projetos realizados e conhecimentos do autor.
+Desenvolver um website com o objetivo de divulgar os projetos realizados e conhecimentos do autor.
 
 ### Justificativa do Projeto
-Este projeto promove uma melhor experiência para quem deseja conhecer saber mais sobre o autor, tendo amplas informações e maneiras de contatos.
+Este projeto promove uma melhor experiência para quem deseja conhecer mais sobre o autor, tendo amplas informações e maneiras de contatos.
 
 ### Prazo
 2 Semanas
 
 ### Descrição do Projeto e principais requisitos.
-* Protótipo de baixa fidelidade.
-* Protótipo de alta fidelidade.
-* header - Informações breves como nome, descrição.
-* section 1 - Apresentar as habilidades.
-* section 2 - Apresentação dos projetos já desenvolvidos.
-* section 3 - Seção destinada a exibir as formações e experiencias profissionais.
+Desenvolvimento de um portfólio pessoal para apresentação profissional, contendo informações sobre habilidades, experiências, formações e projetos desenvolvidos.
 
+#### Protótipos:
+* Protótipo de baixa fidelidade (wireframe) para estruturar o layout e navegação.
+* Protótipo de alta fidelidade, (figma) representando o design final com identidade visual definida.
+
+#### Estrutura do site:
+##### Header
+* Nome completo, profissão e breve descrição.
+* Links para redes profissionais (LinkedIn e GitHub).
+
+##### Seção 1 – Habilidades
+* Apresentar competências técnicas e interpessoais.
+
+##### Seção 2 – Projetos
+* Mostrar projetos desenvolvidos com imagens, descrições e links.
+
+##### Seção 3 – Formação e Experiências Profissionais
+* Listar cursos, certificações e histórico profissional.
 
 ### Equipe do Projeto
 |     Nome            | Responsabilidade                  | Nivel de Autoridade |
@@ -49,7 +59,8 @@ Guilherme Moreira
 
 #### Restrições
 * Prazo máximo 14 dias.
-* Não utilizar frameworks.
+* Limitação de recursos externos.
+* Design Autoral.
 
 ### Entregáveis
 #### Protótipos
@@ -82,8 +93,9 @@ Guilherme Moreira
 #### Entrada
 Orçamento total: 2000
 
-####Saída
-|     Descrição      |  Valor Unitário  | Quantidade (h / un) | Total (R$)    |
-| -------------      |   -------------  | -------------       | ------------- |
-| Designer           |   40,00          | 20/h                | R$ 800,00     |
-| Dev. Front-end JR  |   30,00          | 28h                 | R$ 840,00     |
+#### Saída
+|     Descrição          |  Valor Unitário  | Quantidade (h / un) | Total (R$)    |
+| -------------          |   -------------  | -------------       | ------------- |
+| Designer               |   40,00          | 20/h                | R$ 800,00     |
+| Dev. Front-end JR      |   30,00          | 28h                 | R$ 840,00     |
+| Reserva de contingência|                  |                     | R$ 200,00     |
